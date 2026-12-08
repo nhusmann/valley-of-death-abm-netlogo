@@ -17,7 +17,6 @@ steht in Anhang A der Arbeit. Der Code ist in Anhang B abgedruckt.
 | `model/versions/archiv/` | Frühere Entwicklungsstände (v3, v5, Stand 06.10.2026). Sie wurden für keine berichteten Ergebnisse verwendet. |
 | `results/` | BehaviorSpace-Rohdaten (CSV, Table-Format) aller in der Arbeit berichteten Experimente. |
 | `results/archiv/` | Rohdaten aus der Entwicklungsphase mit älterer Kalibrierung (p₀ = 0.12, δ = 0.6) bzw. einem verworfenen Modellansatz. Nicht Grundlage der Ergebnisse. |
-| `analysis/` | Auswertungsskripte. |
 
 ## Software
 
